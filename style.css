@@ -1,0 +1,76 @@
+body{
+    margin:0;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-family:Arial;
+
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+}
+
+/* caixa central */
+
+.container{
+
+    background:white;
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+
+    text-align:center;
+}
+
+/* input */
+
+input{
+
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+
+    font-size:16px;
+}
+
+/* botão */
+
+button{
+
+    padding:10px 20px;
+
+    background:orange;
+    color:white;
+
+    border:none;
+    border-radius:8px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+/* efeito do mouse */
+
+button:hover{
+
+    transform:scale(1.1);
+    background:red;
+
+}
+
+/* resultado */
+
+#resultado{
+
+    margin-top:20px;
+
+    font-size:20px;
+    font-weight:bold;
+
+}
